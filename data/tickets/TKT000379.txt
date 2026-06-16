@@ -1,0 +1,8 @@
+Ticket ID: TKT000379
+Date: 2025-03-23T07:37:59
+OS: Linux
+Environment: cloud
+Product Version: 1.4
+Subject: Intermittent issue: cannot connect to the server.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

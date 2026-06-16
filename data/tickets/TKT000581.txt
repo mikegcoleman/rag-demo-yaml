@@ -1,0 +1,8 @@
+Ticket ID: TKT000581
+Date: 2025-02-18T19:50:17
+OS: Linux
+Environment: cloud
+Product Version: 2.2
+Subject: Customer reports: data not syncing across devices.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

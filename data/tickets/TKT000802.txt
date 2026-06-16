@@ -1,0 +1,8 @@
+Ticket ID: TKT000802
+Date: 2025-03-01T08:12:13
+OS: Windows
+Environment: cloud
+Product Version: 2.6
+Subject: Printing not working from the application on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

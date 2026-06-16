@@ -1,0 +1,8 @@
+Ticket ID: TKT000534
+Date: 2024-11-27T07:48:02
+OS: Windows
+Environment: self-hosted
+Product Version: 2.7
+Subject: Intermittent issue: user interface not displaying correctly.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

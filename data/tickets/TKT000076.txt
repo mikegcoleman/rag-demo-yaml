@@ -1,0 +1,8 @@
+Ticket ID: TKT000076
+Date: 2025-04-17T19:49:54
+OS: Windows
+Environment: cloud
+Product Version: 2.8
+Subject: Unable to log in during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000738
+Date: 2025-01-21T00:07:49
+OS: Linux
+Environment: self-hosted
+Product Version: 1.8
+Subject: Intermittent issue: application freezes randomly.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

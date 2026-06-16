@@ -1,0 +1,8 @@
+Ticket ID: TKT000219
+Date: 2024-12-14T03:46:43
+OS: Windows
+Environment: self-hosted
+Product Version: 1.6
+Subject: Application crashes on startup while using cloud version.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

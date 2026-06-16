@@ -1,0 +1,8 @@
+Ticket ID: TKT000181
+Date: 2025-04-15T00:05:40
+OS: Linux
+Environment: self-hosted
+Product Version: 1.5
+Subject: Error message when saving data.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

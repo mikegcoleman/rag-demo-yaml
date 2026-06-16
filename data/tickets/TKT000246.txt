@@ -1,0 +1,8 @@
+Ticket ID: TKT000246
+Date: 2024-12-18T17:09:18
+OS: Windows
+Environment: cloud
+Product Version: 2.1
+Subject: Intermittent issue: application crashes on startup.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

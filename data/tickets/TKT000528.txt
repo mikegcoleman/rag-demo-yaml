@@ -1,0 +1,8 @@
+Ticket ID: TKT000528
+Date: 2025-03-20T13:09:25
+OS: Linux
+Environment: self-hosted
+Product Version: 1.2
+Subject: User interface not displaying correctly observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000375
+Date: 2025-01-23T05:11:37
+OS: Linux
+Environment: self-hosted
+Product Version: 2.6
+Subject: Cannot connect to the server observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

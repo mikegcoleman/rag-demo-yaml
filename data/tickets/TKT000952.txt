@@ -1,0 +1,8 @@
+Ticket ID: TKT000952
+Date: 2025-03-12T01:53:56
+OS: macOS
+Environment: cloud
+Product Version: 2.5
+Subject: Customer reports: session times out unexpectedly.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

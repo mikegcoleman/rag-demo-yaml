@@ -1,0 +1,8 @@
+Ticket ID: TKT000440
+Date: 2025-01-08T04:31:45
+OS: Linux
+Environment: cloud
+Product Version: 2.5
+Subject: Update failed to install during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000988
+Date: 2024-12-08T22:00:36
+OS: macOS
+Environment: cloud
+Product Version: 2.8
+Subject: Intermittent issue: session times out unexpectedly.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

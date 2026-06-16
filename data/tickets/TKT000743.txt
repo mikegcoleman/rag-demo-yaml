@@ -1,0 +1,8 @@
+Ticket ID: TKT000743
+Date: 2025-04-05T13:48:35
+OS: Linux
+Environment: cloud
+Product Version: 2.7
+Subject: Application freezes randomly on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

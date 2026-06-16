@@ -1,0 +1,8 @@
+Ticket ID: TKT000374
+Date: 2025-04-07T15:18:46
+OS: Windows
+Environment: self-hosted
+Product Version: 1.7
+Subject: Cannot connect to the server in the latest version.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

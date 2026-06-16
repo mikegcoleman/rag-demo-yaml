@@ -1,0 +1,8 @@
+Ticket ID: TKT000318
+Date: 2025-02-10T21:46:57
+OS: macOS
+Environment: cloud
+Product Version: 1.7
+Subject: Application running slowly observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

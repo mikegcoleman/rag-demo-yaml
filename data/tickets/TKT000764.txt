@@ -1,0 +1,8 @@
+Ticket ID: TKT000764
+Date: 2025-02-27T14:58:52
+OS: Windows
+Environment: cloud
+Product Version: 2.8
+Subject: Intermittent issue: unable to load saved data.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

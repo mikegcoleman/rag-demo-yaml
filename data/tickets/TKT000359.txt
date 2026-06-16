@@ -1,0 +1,8 @@
+Ticket ID: TKT000359
+Date: 2025-01-13T21:17:33
+OS: macOS
+Environment: cloud
+Product Version: 2.2
+Subject: Cannot connect to the server observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

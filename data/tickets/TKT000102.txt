@@ -1,0 +1,8 @@
+Ticket ID: TKT000102
+Date: 2025-04-21T02:01:57
+OS: Windows
+Environment: cloud
+Product Version: 2.0
+Subject: Installation failed.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

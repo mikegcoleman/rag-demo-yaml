@@ -1,0 +1,8 @@
+Ticket ID: TKT000647
+Date: 2025-04-02T00:11:36
+OS: Linux
+Environment: self-hosted
+Product Version: 2.7
+Subject: Features missing after update during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

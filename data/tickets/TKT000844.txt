@@ -1,0 +1,8 @@
+Ticket ID: TKT000844
+Date: 2025-03-11T02:45:47
+OS: macOS
+Environment: cloud
+Product Version: 1.0
+Subject: Customer reports: printing not working from the application.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000941
+Date: 2025-01-02T01:33:36
+OS: Linux
+Environment: self-hosted
+Product Version: 1.5
+Subject: Security certificate error.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

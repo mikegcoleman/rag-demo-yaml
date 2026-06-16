@@ -1,0 +1,4 @@
+data/embeddings.db
+data/bm25.db
+__pycache__/
+*.pyc

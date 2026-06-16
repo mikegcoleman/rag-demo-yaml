@@ -1,0 +1,8 @@
+Ticket ID: TKT000117
+Date: 2024-12-03T23:38:49
+OS: Windows
+Environment: cloud
+Product Version: 2.7
+Subject: Installation failed during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

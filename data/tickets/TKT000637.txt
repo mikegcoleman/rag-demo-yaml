@@ -1,0 +1,8 @@
+Ticket ID: TKT000637
+Date: 2025-02-28T21:49:45
+OS: Linux
+Environment: self-hosted
+Product Version: 1.1
+Subject: Features missing after update on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

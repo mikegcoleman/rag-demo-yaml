@@ -1,0 +1,8 @@
+Ticket ID: TKT000353
+Date: 2024-12-21T11:19:33
+OS: Windows
+Environment: cloud
+Product Version: 2.4
+Subject: Cannot connect to the server.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000291
+Date: 2025-01-30T11:54:44
+OS: Windows
+Environment: cloud
+Product Version: 2.6
+Subject: License activation issue on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

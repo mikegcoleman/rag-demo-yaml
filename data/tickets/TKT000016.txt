@@ -1,0 +1,8 @@
+Ticket ID: TKT000016
+Date: 2024-12-20T00:14:49
+OS: Linux
+Environment: self-hosted
+Product Version: 2.0
+Subject: Application won't launch during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

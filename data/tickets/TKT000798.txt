@@ -1,0 +1,8 @@
+Ticket ID: TKT000798
+Date: 2025-01-23T19:05:52
+OS: Windows
+Environment: self-hosted
+Product Version: 1.2
+Subject: Customer reports: unable to load saved data.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

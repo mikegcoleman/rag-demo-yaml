@@ -1,0 +1,8 @@
+Ticket ID: TKT000602
+Date: 2025-01-26T11:49:46
+OS: macOS
+Environment: cloud
+Product Version: 1.9
+Subject: Features missing after update observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

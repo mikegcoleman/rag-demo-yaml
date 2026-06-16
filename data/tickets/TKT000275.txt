@@ -1,0 +1,8 @@
+Ticket ID: TKT000275
+Date: 2024-12-13T19:54:01
+OS: Linux
+Environment: cloud
+Product Version: 1.2
+Subject: License activation issue during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

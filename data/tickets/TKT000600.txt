@@ -1,0 +1,8 @@
+Ticket ID: TKT000600
+Date: 2025-03-15T23:03:15
+OS: Windows
+Environment: self-hosted
+Product Version: 2.8
+Subject: Features missing after update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

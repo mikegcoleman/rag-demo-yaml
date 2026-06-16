@@ -1,0 +1,8 @@
+Ticket ID: TKT000780
+Date: 2025-01-07T12:17:35
+OS: macOS
+Environment: cloud
+Product Version: 1.2
+Subject: Unable to load saved data on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

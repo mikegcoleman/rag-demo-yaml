@@ -1,0 +1,8 @@
+Ticket ID: TKT000023
+Date: 2025-01-01T11:08:47
+OS: Windows
+Environment: self-hosted
+Product Version: 2.4
+Subject: Intermittent issue: application won't launch.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

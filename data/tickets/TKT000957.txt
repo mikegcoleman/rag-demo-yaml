@@ -1,0 +1,8 @@
+Ticket ID: TKT000957
+Date: 2024-12-11T20:29:18
+OS: Linux
+Environment: cloud
+Product Version: 1.9
+Subject: Session times out unexpectedly.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

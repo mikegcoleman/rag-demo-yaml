@@ -1,0 +1,8 @@
+Ticket ID: TKT000518
+Date: 2025-04-16T06:05:18
+OS: macOS
+Environment: self-hosted
+Product Version: 2.0
+Subject: User interface not displaying correctly on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000095
+Date: 2024-11-21T11:36:25
+OS: Linux
+Environment: cloud
+Product Version: 2.1
+Subject: Unable to log in.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

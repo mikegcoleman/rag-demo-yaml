@@ -1,0 +1,8 @@
+Ticket ID: TKT000723
+Date: 2024-12-19T02:41:13
+OS: macOS
+Environment: cloud
+Product Version: 2.4
+Subject: Customer reports: application freezes randomly.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

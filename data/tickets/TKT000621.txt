@@ -1,0 +1,8 @@
+Ticket ID: TKT000621
+Date: 2025-01-24T10:39:18
+OS: macOS
+Environment: self-hosted
+Product Version: 1.5
+Subject: Features missing after update after recent update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

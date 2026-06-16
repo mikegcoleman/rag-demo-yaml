@@ -1,0 +1,8 @@
+Ticket ID: TKT000451
+Date: 2025-01-20T06:07:29
+OS: Linux
+Environment: cloud
+Product Version: 2.0
+Subject: Permission error when accessing files during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

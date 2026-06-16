@@ -1,0 +1,8 @@
+Ticket ID: TKT000484
+Date: 2025-01-06T19:43:38
+OS: Windows
+Environment: cloud
+Product Version: 2.0
+Subject: Customer reports: permission error when accessing files.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

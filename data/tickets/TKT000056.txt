@@ -1,0 +1,8 @@
+Ticket ID: TKT000056
+Date: 2024-12-22T12:05:37
+OS: macOS
+Environment: cloud
+Product Version: 2.6
+Subject: Unable to log in on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

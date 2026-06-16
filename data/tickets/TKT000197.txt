@@ -1,0 +1,8 @@
+Ticket ID: TKT000197
+Date: 2024-12-04T01:49:36
+OS: Windows
+Environment: self-hosted
+Product Version: 1.6
+Subject: Error message when saving data observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

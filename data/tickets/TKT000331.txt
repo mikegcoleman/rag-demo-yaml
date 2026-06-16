@@ -1,0 +1,8 @@
+Ticket ID: TKT000331
+Date: 2024-12-15T20:28:39
+OS: Linux
+Environment: self-hosted
+Product Version: 1.2
+Subject: Application running slowly on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

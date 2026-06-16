@@ -1,0 +1,8 @@
+Ticket ID: TKT000461
+Date: 2024-12-13T11:00:49
+OS: Linux
+Environment: self-hosted
+Product Version: 2.2
+Subject: Customer reports: permission error when accessing files.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

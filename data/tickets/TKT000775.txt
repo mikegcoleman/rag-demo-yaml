@@ -1,0 +1,8 @@
+Ticket ID: TKT000775
+Date: 2025-02-18T03:43:07
+OS: macOS
+Environment: self-hosted
+Product Version: 2.7
+Subject: Intermittent issue: unable to load saved data.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

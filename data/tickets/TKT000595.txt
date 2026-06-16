@@ -1,0 +1,8 @@
+Ticket ID: TKT000595
+Date: 2025-03-05T16:36:48
+OS: macOS
+Environment: self-hosted
+Product Version: 1.6
+Subject: Data not syncing across devices during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

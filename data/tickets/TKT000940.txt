@@ -1,0 +1,8 @@
+Ticket ID: TKT000940
+Date: 2025-02-28T08:19:02
+OS: Linux
+Environment: self-hosted
+Product Version: 2.8
+Subject: Security certificate error observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

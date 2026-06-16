@@ -1,0 +1,8 @@
+Ticket ID: TKT000989
+Date: 2025-03-21T22:19:18
+OS: Linux
+Environment: cloud
+Product Version: 1.8
+Subject: Session times out unexpectedly during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

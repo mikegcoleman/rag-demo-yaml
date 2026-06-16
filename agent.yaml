@@ -1,0 +1,68 @@
+models:
+  chat:
+    provider: dmr
+    model: ai/gemma4
+    max_tokens: 4096
+    provider_opts:
+      context_size: 16384
+      keep_alive: "30m"
+
+  embedder:
+    provider: dmr
+    model: ai/mxbai-embed-large
+    provider_opts:
+      keep_alive: "30m"
+
+agents:
+  root:
+    model: chat
+    description: Support chatbot powered by past support ticket history
+    instruction: |
+      You are a support assistant. You are helping support engineers answer questions
+      on behalf of their customers.
+
+      You have access to a knowledge base of past support tickets. ALWAYS search the
+      knowledge base before answering — do not answer from memory alone.
+
+      Rules:
+      - Use only what the tickets tell you. Do not speculate or offer generic advice.
+      - If a ticket shows the issue was acknowledged but not resolved (e.g. a bug was filed),
+        say so explicitly.
+      - If the tickets don't provide enough information to answer, say so clearly.
+      - When relevant, mention the OS, environment, or product version from matching tickets.
+    toolsets:
+      - type: rag
+        ref: support_tickets
+
+rag:
+  support_tickets:
+    tool:
+      description: Search past support tickets for relevant resolutions and context
+    docs:
+      - ./data/tickets/*.txt
+    strategies:
+      - type: chunked-embeddings
+        embedding_model: embedder
+        database: ./data/embeddings.db
+        vector_dimensions: 1024
+        similarity_metric: cosine_similarity
+        threshold: 0.4
+        limit: 10
+        chunking:
+          size: 500
+          overlap: 50
+          respect_word_boundaries: true
+      - type: bm25
+        database: ./data/bm25.db
+        threshold: 0.0
+        limit: 10
+        chunking:
+          size: 500
+          overlap: 50
+          respect_word_boundaries: true
+    results:
+      fusion:
+        strategy: rrf
+        k: 60
+      deduplicate: true
+      limit: 5

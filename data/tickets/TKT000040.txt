@@ -1,0 +1,8 @@
+Ticket ID: TKT000040
+Date: 2025-03-16T22:35:34
+OS: macOS
+Environment: cloud
+Product Version: 2.5
+Subject: Application won't launch during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

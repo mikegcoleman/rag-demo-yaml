@@ -1,0 +1,8 @@
+Ticket ID: TKT000998
+Date: 2025-03-06T07:31:24
+OS: Windows
+Environment: self-hosted
+Product Version: 2.0
+Subject: Customer reports: session times out unexpectedly.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

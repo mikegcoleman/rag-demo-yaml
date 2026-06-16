@@ -1,0 +1,8 @@
+Ticket ID: TKT000463
+Date: 2025-03-23T17:10:39
+OS: Linux
+Environment: self-hosted
+Product Version: 2.4
+Subject: Permission error when accessing files.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000268
+Date: 2024-11-30T02:22:43
+OS: Linux
+Environment: cloud
+Product Version: 1.8
+Subject: Customer reports: license activation issue.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

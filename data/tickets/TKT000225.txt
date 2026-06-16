@@ -1,0 +1,8 @@
+Ticket ID: TKT000225
+Date: 2025-01-27T09:49:05
+OS: macOS
+Environment: self-hosted
+Product Version: 1.8
+Subject: Application crashes on startup observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

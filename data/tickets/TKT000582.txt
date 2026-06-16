@@ -1,0 +1,8 @@
+Ticket ID: TKT000582
+Date: 2024-12-24T06:36:49
+OS: macOS
+Environment: cloud
+Product Version: 1.0
+Subject: Data not syncing across devices observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

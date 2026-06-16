@@ -1,0 +1,8 @@
+Ticket ID: TKT000559
+Date: 2024-12-11T11:43:56
+OS: Windows
+Environment: self-hosted
+Product Version: 2.7
+Subject: Data not syncing across devices on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

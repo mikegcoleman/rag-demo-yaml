@@ -1,0 +1,8 @@
+Ticket ID: TKT000832
+Date: 2024-12-10T23:44:06
+OS: Windows
+Environment: self-hosted
+Product Version: 2.8
+Subject: Customer reports: printing not working from the application.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

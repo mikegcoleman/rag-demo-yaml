@@ -1,0 +1,8 @@
+Ticket ID: TKT000948
+Date: 2025-01-21T11:16:19
+OS: macOS
+Environment: cloud
+Product Version: 1.8
+Subject: Security certificate error on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

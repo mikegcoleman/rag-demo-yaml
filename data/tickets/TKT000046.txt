@@ -1,0 +1,8 @@
+Ticket ID: TKT000046
+Date: 2024-12-07T03:30:17
+OS: Linux
+Environment: self-hosted
+Product Version: 2.7
+Subject: Application won't launch in the latest version.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

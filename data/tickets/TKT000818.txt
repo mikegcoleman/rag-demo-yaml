@@ -1,0 +1,8 @@
+Ticket ID: TKT000818
+Date: 2025-03-30T22:37:50
+OS: Linux
+Environment: cloud
+Product Version: 1.8
+Subject: Printing not working from the application.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

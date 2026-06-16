@@ -1,0 +1,8 @@
+Ticket ID: TKT000211
+Date: 2025-04-09T13:38:10
+OS: Windows
+Environment: cloud
+Product Version: 1.5
+Subject: Application crashes on startup on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

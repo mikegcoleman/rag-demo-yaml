@@ -1,0 +1,8 @@
+Ticket ID: TKT000769
+Date: 2025-04-14T05:56:28
+OS: Windows
+Environment: cloud
+Product Version: 1.6
+Subject: Unable to load saved data.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000456
+Date: 2025-01-14T14:58:28
+OS: Windows
+Environment: cloud
+Product Version: 2.3
+Subject: Permission error when accessing files after recent update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

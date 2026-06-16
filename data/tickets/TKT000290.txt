@@ -1,0 +1,8 @@
+Ticket ID: TKT000290
+Date: 2024-12-13T04:29:16
+OS: macOS
+Environment: cloud
+Product Version: 1.7
+Subject: Customer reports: license activation issue.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000609
+Date: 2025-03-08T04:18:43
+OS: Linux
+Environment: self-hosted
+Product Version: 1.3
+Subject: Features missing after update persists across restarts.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

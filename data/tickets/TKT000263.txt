@@ -1,0 +1,8 @@
+Ticket ID: TKT000263
+Date: 2024-12-10T08:16:26
+OS: Windows
+Environment: cloud
+Product Version: 2.8
+Subject: License activation issue observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000814
+Date: 2025-03-29T06:41:18
+OS: macOS
+Environment: cloud
+Product Version: 2.3
+Subject: Printing not working from the application during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

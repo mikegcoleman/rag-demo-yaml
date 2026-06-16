@@ -1,0 +1,8 @@
+Ticket ID: TKT000745
+Date: 2025-04-13T07:39:34
+OS: Linux
+Environment: self-hosted
+Product Version: 2.6
+Subject: Application freezes randomly after recent update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

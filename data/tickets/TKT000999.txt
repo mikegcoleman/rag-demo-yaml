@@ -1,0 +1,8 @@
+Ticket ID: TKT000999
+Date: 2025-01-09T11:33:39
+OS: Windows
+Environment: self-hosted
+Product Version: 2.8
+Subject: Session times out unexpectedly on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

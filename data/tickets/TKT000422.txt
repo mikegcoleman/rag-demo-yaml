@@ -1,0 +1,8 @@
+Ticket ID: TKT000422
+Date: 2025-04-06T19:35:08
+OS: Linux
+Environment: self-hosted
+Product Version: 2.1
+Subject: Customer reports: update failed to install.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

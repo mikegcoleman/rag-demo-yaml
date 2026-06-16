@@ -1,0 +1,8 @@
+Ticket ID: TKT000896
+Date: 2025-03-24T06:44:06
+OS: Linux
+Environment: cloud
+Product Version: 1.7
+Subject: Keyboard shortcuts not functioning on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

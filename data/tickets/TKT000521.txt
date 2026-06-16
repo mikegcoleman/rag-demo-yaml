@@ -1,0 +1,8 @@
+Ticket ID: TKT000521
+Date: 2025-01-22T07:41:54
+OS: Linux
+Environment: cloud
+Product Version: 2.7
+Subject: User interface not displaying correctly.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

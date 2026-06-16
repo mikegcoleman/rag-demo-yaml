@@ -1,0 +1,8 @@
+Ticket ID: TKT000193
+Date: 2025-01-13T08:13:58
+OS: Linux
+Environment: cloud
+Product Version: 2.4
+Subject: Customer reports: error message when saving data.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

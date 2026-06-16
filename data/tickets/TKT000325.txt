@@ -1,0 +1,8 @@
+Ticket ID: TKT000325
+Date: 2024-12-26T09:25:43
+OS: Linux
+Environment: self-hosted
+Product Version: 2.8
+Subject: Application running slowly during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

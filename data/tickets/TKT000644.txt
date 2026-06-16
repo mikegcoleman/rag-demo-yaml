@@ -1,0 +1,8 @@
+Ticket ID: TKT000644
+Date: 2025-01-11T02:42:50
+OS: macOS
+Environment: cloud
+Product Version: 1.4
+Subject: Intermittent issue: features missing after update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

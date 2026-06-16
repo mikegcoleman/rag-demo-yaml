@@ -1,0 +1,8 @@
+Ticket ID: TKT000358
+Date: 2024-12-01T06:02:17
+OS: Windows
+Environment: self-hosted
+Product Version: 2.5
+Subject: Intermittent issue: cannot connect to the server.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

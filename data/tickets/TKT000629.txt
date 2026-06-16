@@ -1,0 +1,8 @@
+Ticket ID: TKT000629
+Date: 2025-04-02T19:36:50
+OS: Linux
+Environment: cloud
+Product Version: 2.3
+Subject: Intermittent issue: features missing after update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

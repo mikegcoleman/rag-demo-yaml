@@ -1,0 +1,8 @@
+Ticket ID: TKT000811
+Date: 2024-12-22T13:52:58
+OS: Linux
+Environment: self-hosted
+Product Version: 1.5
+Subject: Printing not working from the application.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

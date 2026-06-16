@@ -1,0 +1,8 @@
+Ticket ID: TKT000128
+Date: 2024-12-13T03:26:40
+OS: Linux
+Environment: cloud
+Product Version: 2.6
+Subject: Intermittent issue: installation failed.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

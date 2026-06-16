@@ -1,0 +1,8 @@
+Ticket ID: TKT000514
+Date: 2025-03-20T16:01:46
+OS: macOS
+Environment: cloud
+Product Version: 2.1
+Subject: User interface not displaying correctly observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000586
+Date: 2024-12-07T19:10:31
+OS: Windows
+Environment: self-hosted
+Product Version: 1.4
+Subject: Data not syncing across devices during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

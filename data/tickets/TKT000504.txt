@@ -1,0 +1,8 @@
+Ticket ID: TKT000504
+Date: 2025-02-11T11:24:56
+OS: Windows
+Environment: self-hosted
+Product Version: 1.6
+Subject: User interface not displaying correctly during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

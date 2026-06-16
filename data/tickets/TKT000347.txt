@@ -1,0 +1,8 @@
+Ticket ID: TKT000347
+Date: 2024-12-21T01:23:41
+OS: Windows
+Environment: cloud
+Product Version: 2.8
+Subject: Application running slowly after recent update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

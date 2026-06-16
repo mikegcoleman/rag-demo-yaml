@@ -1,0 +1,8 @@
+Ticket ID: TKT000663
+Date: 2025-02-09T18:22:06
+OS: macOS
+Environment: cloud
+Product Version: 2.0
+Subject: Intermittent issue: configuration file corrupted.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

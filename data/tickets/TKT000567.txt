@@ -1,0 +1,8 @@
+Ticket ID: TKT000567
+Date: 2025-04-01T11:04:11
+OS: macOS
+Environment: self-hosted
+Product Version: 2.2
+Subject: Data not syncing across devices on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

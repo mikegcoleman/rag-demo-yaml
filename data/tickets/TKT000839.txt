@@ -1,0 +1,8 @@
+Ticket ID: TKT000839
+Date: 2025-02-26T08:23:20
+OS: Windows
+Environment: cloud
+Product Version: 2.0
+Subject: Printing not working from the application after recent update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

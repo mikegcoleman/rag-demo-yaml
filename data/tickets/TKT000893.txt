@@ -1,0 +1,8 @@
+Ticket ID: TKT000893
+Date: 2024-12-14T02:07:40
+OS: macOS
+Environment: self-hosted
+Product Version: 1.1
+Subject: Keyboard shortcuts not functioning after recent update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

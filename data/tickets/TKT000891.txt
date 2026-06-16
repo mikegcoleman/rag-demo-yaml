@@ -1,0 +1,8 @@
+Ticket ID: TKT000891
+Date: 2024-12-04T11:00:34
+OS: Linux
+Environment: self-hosted
+Product Version: 1.8
+Subject: Keyboard shortcuts not functioning after recent update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

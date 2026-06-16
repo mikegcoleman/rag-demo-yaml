@@ -1,0 +1,8 @@
+Ticket ID: TKT000935
+Date: 2025-01-03T08:55:43
+OS: Windows
+Environment: cloud
+Product Version: 2.0
+Subject: Security certificate error observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

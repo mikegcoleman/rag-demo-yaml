@@ -1,0 +1,8 @@
+Ticket ID: TKT000131
+Date: 2024-12-20T12:53:21
+OS: Linux
+Environment: self-hosted
+Product Version: 1.1
+Subject: Installation failed in the latest version.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

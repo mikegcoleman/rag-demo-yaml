@@ -1,0 +1,8 @@
+Ticket ID: TKT000747
+Date: 2025-01-25T11:12:23
+OS: Linux
+Environment: self-hosted
+Product Version: 1.1
+Subject: Application freezes randomly during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

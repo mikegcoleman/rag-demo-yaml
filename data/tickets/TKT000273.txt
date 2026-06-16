@@ -1,0 +1,8 @@
+Ticket ID: TKT000273
+Date: 2025-03-27T12:16:50
+OS: macOS
+Environment: cloud
+Product Version: 2.8
+Subject: License activation issue during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

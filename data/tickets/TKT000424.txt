@@ -1,0 +1,8 @@
+Ticket ID: TKT000424
+Date: 2025-01-17T14:50:15
+OS: macOS
+Environment: self-hosted
+Product Version: 2.0
+Subject: Update failed to install after recent update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

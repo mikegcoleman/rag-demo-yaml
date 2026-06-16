@@ -1,0 +1,8 @@
+Ticket ID: TKT000577
+Date: 2024-11-28T23:09:56
+OS: macOS
+Environment: cloud
+Product Version: 1.6
+Subject: Data not syncing across devices after recent update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

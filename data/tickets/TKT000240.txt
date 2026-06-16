@@ -1,0 +1,8 @@
+Ticket ID: TKT000240
+Date: 2024-11-25T19:39:46
+OS: Windows
+Environment: self-hosted
+Product Version: 2.6
+Subject: Application crashes on startup observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

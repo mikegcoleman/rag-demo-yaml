@@ -1,0 +1,8 @@
+Ticket ID: TKT000213
+Date: 2025-01-13T05:48:19
+OS: macOS
+Environment: cloud
+Product Version: 1.1
+Subject: Customer reports: application crashes on startup.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

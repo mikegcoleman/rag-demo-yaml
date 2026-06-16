@@ -1,0 +1,8 @@
+Ticket ID: TKT000667
+Date: 2024-12-21T14:39:57
+OS: Windows
+Environment: cloud
+Product Version: 2.7
+Subject: Intermittent issue: configuration file corrupted.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

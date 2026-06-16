@@ -1,0 +1,8 @@
+Ticket ID: TKT000126
+Date: 2025-02-19T17:49:04
+OS: macOS
+Environment: self-hosted
+Product Version: 2.0
+Subject: Intermittent issue: installation failed.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000903
+Date: 2025-02-17T15:36:29
+OS: macOS
+Environment: self-hosted
+Product Version: 2.3
+Subject: Intermittent issue: security certificate error.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

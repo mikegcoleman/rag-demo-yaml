@@ -1,0 +1,8 @@
+Ticket ID: TKT000079
+Date: 2025-04-22T09:45:43
+OS: Windows
+Environment: self-hosted
+Product Version: 1.2
+Subject: Unable to log in.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

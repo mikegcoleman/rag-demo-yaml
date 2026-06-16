@@ -1,0 +1,8 @@
+Ticket ID: TKT000801
+Date: 2025-01-06T11:03:18
+OS: Linux
+Environment: self-hosted
+Product Version: 2.4
+Subject: Printing not working from the application on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

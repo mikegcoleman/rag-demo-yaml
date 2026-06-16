@@ -1,0 +1,8 @@
+Ticket ID: TKT000701
+Date: 2025-03-19T04:10:19
+OS: macOS
+Environment: self-hosted
+Product Version: 2.0
+Subject: Intermittent issue: application freezes randomly.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

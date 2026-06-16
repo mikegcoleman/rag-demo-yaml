@@ -1,0 +1,8 @@
+Ticket ID: TKT000931
+Date: 2025-04-16T07:25:03
+OS: Windows
+Environment: cloud
+Product Version: 2.1
+Subject: Security certificate error after recent update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

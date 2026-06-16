@@ -1,0 +1,8 @@
+Ticket ID: TKT000426
+Date: 2024-12-04T07:00:41
+OS: Linux
+Environment: self-hosted
+Product Version: 2.4
+Subject: Update failed to install.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

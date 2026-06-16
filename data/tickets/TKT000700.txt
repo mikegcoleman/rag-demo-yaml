@@ -1,0 +1,8 @@
+Ticket ID: TKT000700
+Date: 2025-01-03T03:24:50
+OS: Linux
+Environment: self-hosted
+Product Version: 2.4
+Subject: Application freezes randomly observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

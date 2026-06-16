@@ -1,0 +1,8 @@
+Ticket ID: TKT000062
+Date: 2025-02-10T07:10:32
+OS: Windows
+Environment: cloud
+Product Version: 1.2
+Subject: Customer reports: unable to log in.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

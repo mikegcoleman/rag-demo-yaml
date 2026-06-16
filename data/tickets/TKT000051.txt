@@ -1,0 +1,8 @@
+Ticket ID: TKT000051
+Date: 2025-01-11T04:58:24
+OS: Linux
+Environment: self-hosted
+Product Version: 2.3
+Subject: Unable to log in observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

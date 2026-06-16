@@ -1,0 +1,8 @@
+Ticket ID: TKT000270
+Date: 2025-01-19T12:23:58
+OS: Linux
+Environment: cloud
+Product Version: 2.7
+Subject: Intermittent issue: license activation issue.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000513
+Date: 2024-12-20T21:13:18
+OS: Linux
+Environment: cloud
+Product Version: 1.7
+Subject: User interface not displaying correctly during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

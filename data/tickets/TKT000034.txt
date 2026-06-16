@@ -1,0 +1,8 @@
+Ticket ID: TKT000034
+Date: 2025-04-13T00:57:02
+OS: Windows
+Environment: self-hosted
+Product Version: 2.3
+Subject: Application won't launch during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

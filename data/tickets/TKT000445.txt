@@ -1,0 +1,8 @@
+Ticket ID: TKT000445
+Date: 2025-04-13T14:27:03
+OS: Windows
+Environment: cloud
+Product Version: 1.1
+Subject: Update failed to install during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

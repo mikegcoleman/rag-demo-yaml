@@ -1,0 +1,8 @@
+Ticket ID: TKT000774
+Date: 2025-01-12T19:11:11
+OS: Linux
+Environment: self-hosted
+Product Version: 1.6
+Subject: Unable to load saved data during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000458
+Date: 2025-01-19T00:53:04
+OS: Linux
+Environment: cloud
+Product Version: 2.8
+Subject: Permission error when accessing files observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

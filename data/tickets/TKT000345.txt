@@ -1,0 +1,8 @@
+Ticket ID: TKT000345
+Date: 2024-12-29T13:49:19
+OS: Linux
+Environment: cloud
+Product Version: 1.7
+Subject: Application running slowly.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000576
+Date: 2025-01-08T17:44:19
+OS: Windows
+Environment: cloud
+Product Version: 1.0
+Subject: Data not syncing across devices on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

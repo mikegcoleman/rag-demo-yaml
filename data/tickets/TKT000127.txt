@@ -1,0 +1,8 @@
+Ticket ID: TKT000127
+Date: 2024-11-24T15:01:26
+OS: macOS
+Environment: cloud
+Product Version: 2.2
+Subject: Installation failed on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

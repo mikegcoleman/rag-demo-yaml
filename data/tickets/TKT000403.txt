@@ -1,0 +1,8 @@
+Ticket ID: TKT000403
+Date: 2024-12-15T02:00:54
+OS: Linux
+Environment: self-hosted
+Product Version: 1.5
+Subject: Update failed to install on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

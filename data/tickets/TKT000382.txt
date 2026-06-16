@@ -1,0 +1,8 @@
+Ticket ID: TKT000382
+Date: 2025-01-20T09:54:09
+OS: macOS
+Environment: self-hosted
+Product Version: 1.3
+Subject: Cannot connect to the server after recent update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000198
+Date: 2025-01-25T18:00:36
+OS: macOS
+Environment: cloud
+Product Version: 1.2
+Subject: Error message when saving data.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000354
+Date: 2025-04-21T22:43:12
+OS: macOS
+Environment: cloud
+Product Version: 1.5
+Subject: Intermittent issue: cannot connect to the server.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000808
+Date: 2025-02-04T20:18:24
+OS: macOS
+Environment: self-hosted
+Product Version: 2.7
+Subject: Printing not working from the application observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

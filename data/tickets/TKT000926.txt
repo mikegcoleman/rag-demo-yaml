@@ -1,0 +1,8 @@
+Ticket ID: TKT000926
+Date: 2024-12-07T15:24:01
+OS: macOS
+Environment: cloud
+Product Version: 2.3
+Subject: Security certificate error observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

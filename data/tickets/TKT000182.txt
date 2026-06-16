@@ -1,0 +1,8 @@
+Ticket ID: TKT000182
+Date: 2025-04-06T13:00:51
+OS: Windows
+Environment: cloud
+Product Version: 2.8
+Subject: Intermittent issue: error message when saving data.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

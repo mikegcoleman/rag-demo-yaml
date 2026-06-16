@@ -1,0 +1,8 @@
+Ticket ID: TKT000899
+Date: 2025-03-16T11:57:51
+OS: macOS
+Environment: self-hosted
+Product Version: 2.3
+Subject: Keyboard shortcuts not functioning on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

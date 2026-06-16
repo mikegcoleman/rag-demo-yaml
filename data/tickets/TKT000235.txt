@@ -1,0 +1,8 @@
+Ticket ID: TKT000235
+Date: 2024-12-16T05:22:05
+OS: Linux
+Environment: self-hosted
+Product Version: 2.6
+Subject: Customer reports: application crashes on startup.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

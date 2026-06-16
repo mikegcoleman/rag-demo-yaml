@@ -1,0 +1,8 @@
+Ticket ID: TKT000159
+Date: 2025-03-27T08:44:53
+OS: Windows
+Environment: cloud
+Product Version: 2.8
+Subject: Error message when saving data after recent update.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

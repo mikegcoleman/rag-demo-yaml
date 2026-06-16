@@ -1,0 +1,8 @@
+Ticket ID: TKT000080
+Date: 2025-04-02T16:58:29
+OS: macOS
+Environment: cloud
+Product Version: 1.7
+Subject: Unable to log in.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000311
+Date: 2024-12-10T10:16:03
+OS: macOS
+Environment: self-hosted
+Product Version: 1.9
+Subject: Customer reports: application running slowly.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

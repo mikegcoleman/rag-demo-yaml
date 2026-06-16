@@ -1,0 +1,8 @@
+Ticket ID: TKT000031
+Date: 2025-03-20T10:54:41
+OS: Windows
+Environment: cloud
+Product Version: 2.8
+Subject: Customer reports: application won't launch.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

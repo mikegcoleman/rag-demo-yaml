@@ -1,0 +1,8 @@
+Ticket ID: TKT000792
+Date: 2025-02-06T17:18:26
+OS: macOS
+Environment: self-hosted
+Product Version: 1.0
+Subject: Unable to load saved data observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

@@ -1,0 +1,8 @@
+Ticket ID: TKT000376
+Date: 2024-11-21T16:36:19
+OS: Windows
+Environment: cloud
+Product Version: 2.4
+Subject: Cannot connect to the server during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

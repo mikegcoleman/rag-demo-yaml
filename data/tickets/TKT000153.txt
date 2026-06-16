@@ -1,0 +1,8 @@
+Ticket ID: TKT000153
+Date: 2025-01-04T15:47:47
+OS: Linux
+Environment: cloud
+Product Version: 1.4
+Subject: Error message when saving data during workflow execution.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

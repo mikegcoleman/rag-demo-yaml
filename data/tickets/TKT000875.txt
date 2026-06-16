@@ -1,0 +1,8 @@
+Ticket ID: TKT000875
+Date: 2024-12-16T09:35:43
+OS: macOS
+Environment: cloud
+Product Version: 2.5
+Subject: Intermittent issue: keyboard shortcuts not functioning.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

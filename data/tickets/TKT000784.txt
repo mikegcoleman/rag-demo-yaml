@@ -1,0 +1,8 @@
+Ticket ID: TKT000784
+Date: 2024-12-23T01:23:16
+OS: Linux
+Environment: self-hosted
+Product Version: 1.4
+Subject: Unable to load saved data.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

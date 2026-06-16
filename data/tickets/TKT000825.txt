@@ -1,0 +1,8 @@
+Ticket ID: TKT000825
+Date: 2024-11-29T13:03:09
+OS: Windows
+Environment: cloud
+Product Version: 1.4
+Subject: Intermittent issue: printing not working from the application.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

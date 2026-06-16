@@ -1,0 +1,8 @@
+Ticket ID: TKT000508
+Date: 2025-04-21T18:40:19
+OS: Windows
+Environment: cloud
+Product Version: 2.4
+Subject: User interface not displaying correctly on Windows platform.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

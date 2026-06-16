@@ -1,0 +1,8 @@
+Ticket ID: TKT000036
+Date: 2025-02-06T02:41:23
+OS: macOS
+Environment: cloud
+Product Version: 2.3
+Subject: Application won't launch observed during login.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.

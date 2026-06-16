@@ -1,0 +1,8 @@
+Ticket ID: TKT000797
+Date: 2025-03-10T04:44:14
+OS: Linux
+Environment: cloud
+Product Version: 2.7
+Subject: Intermittent issue: unable to load saved data.
+Resolution: Issue acknowledged. Bug filed.
+Details: The issue has been acknowledged by support and a bug has been filed.
